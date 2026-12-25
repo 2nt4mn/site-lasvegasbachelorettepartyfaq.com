@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lasvegasbachelorettepartyfaq.com/sitemap.xml
